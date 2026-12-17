@@ -9,6 +9,18 @@ and this project adheres to [Semantic Versioning].
 
 - /
 
+## [1.0.1] - 2026-12-17
+
+### Changed
+
+- Reduced gallery scroll gif size
+- Converted gallery scroll gif embed from markdown to html for consistency
+
+### Fixed
+
+- Added html line breaks to README Our Work section to prevent line collapsing
+- Implemented gitignore to prevent Thumbs.db files from being tracked (oops!)
+
 ## [1.0.0] - 2026-12-17
 
 - initial release
@@ -19,4 +31,5 @@ and this project adheres to [Semantic Versioning].
 
 <!-- Versions -->
 [unreleased]: https://github.com/michaelcurrydesign/wellspring/compare/main...dev
+[1.0.1]: https://github.com/Author/Repository/releases/tag/v1.0.1
 [1.0.0]: https://github.com/Author/Repository/releases/tag/v1.0.0

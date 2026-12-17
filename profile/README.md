@@ -1,7 +1,9 @@
 <!-- markdownlint-disable-next-line MD041-->
 <div align="center">
 
-[![Cycling video showing stills from Lion King Broadway, Universal Transformers, Disney Maleficent Dragon, and Katy Perry's Super Bowl Lion][gallery-header-scroll]][Gallery]
+<a href="https://michaelcurrydesign.com/gallery">
+    <img alt="Cycling video showing stills from Lion King Broadway, Universal Transformers, Disney Maleficent Dragon, and Katy Perry's Super Bowl Lion" src="./media/gallery-header-scroll.gif">
+</a>
 
 # [Michael Curry Design Inc][MCD]
 
@@ -31,13 +33,13 @@ Windows Server administration scripts, information and file management tools, pl
 ## Our Work
 
 [The Lion King Broadway] - With Julie Taymor
-[Katy Perry's 2015 Super Bowl Lion]
-[Disneyland Paris Maleficent Dragon]
-[Disney Parks Kevin]
-[Disney Cruise Lines Frozen]
-[Universal Parks Velociraptors]
-[Universal Parks Transformers]
-[and so much more...][Gallery] - Check out our gallery
+<br>[Katy Perry's 2015 Super Bowl Lion]
+<br>[Disneyland Paris Maleficent Dragon]
+<br>[Disney Parks Kevin]
+<br>[Disney Cruise Lines Frozen]
+<br>[Universal Parks Velociraptors]
+<br>[Universal Parks Transformers]
+<br>[and so much more...][Gallery] - Check out our gallery
 
 <div align="center">
     <a href="https://michaelcurrydesign.com">
@@ -51,9 +53,6 @@ Windows Server administration scripts, information and file management tools, pl
 
 <!-- links -->
 [MCD]: https://michaelcurrydesign.com
-
-<!-- media -->
-[gallery-header-scroll]: .\media\gallery-header-scroll.gif
 
 <!-- projects -->
 [The Lion King Broadway]: https://www.michaelcurrydesign.com/lionking
